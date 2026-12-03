@@ -1,6 +1,6 @@
 module github.com/konflux-ci/task-runner/deps/go-tools/cosign
 
-go 1.25.0
+go 1.27.0
 
 tool github.com/sigstore/cosign/v2/cmd/cosign
 
@@ -199,7 +199,7 @@ require (
 	github.com/secure-systems-lab/go-securesystemslib v0.9.1 // indirect
 	github.com/segmentio/asm v1.2.0 // indirect
 	github.com/shibumi/go-pathspec v1.3.0 // indirect
-	github.com/sigstore/cosign/v2 v2.6.3 // indirect
+	github.com/sigstore/cosign/v2 v2.6.6 // indirect
 	github.com/sigstore/fulcio v1.8.4 // indirect
 	github.com/sigstore/protobuf-specs v0.5.0 // indirect
 	github.com/sigstore/rekor v1.4.3 // indirect
